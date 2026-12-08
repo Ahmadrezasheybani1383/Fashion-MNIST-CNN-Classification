@@ -1,0 +1,25 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Model checkpoints and saved models
+checkpoints/
+*.keras
+*.h5
+*.weights.h5
+
+# Temporary files
+*.log
+.DS_Store
